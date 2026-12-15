@@ -12,6 +12,51 @@ import subprocess
 PUBLIC_NAMES = ('.nojekyll', 'index.html', 'auth.js', 'designs.json', 'assets', 'model', 'easter')
 BUDGET = 1_000_000_000
 
+
+def assemble_release_files(repo):
+    """Restore large delivery assets from checked transfer parts in a clean checkout."""
+    import gzip
+    import hashlib
+    import json
+
+    model = (repo / 'model').resolve()
+    parts = model / 'release-parts'
+    manifest = parts / 'parts.json'
+    if not manifest.is_file():
+        return
+    if parts.is_symlink() or manifest.is_symlink():
+        raise ValueError('Release parts must be regular files')
+    release = json.loads((model / 'release.json').read_text())
+    inventory = {**release['assets'], **release['runtime_assets'],
+                 **{'brochure/' + k: v for k, v in release['brochure']['assets'].items()},
+                 **release.get('previous_assets', {}), **release.get('previous_runtime_assets', {})}
+    for name, item in json.loads(manifest.read_text()).items():
+        target = model / name
+        info = inventory[name]
+        if (not target.resolve().is_relative_to(model) or target.is_symlink()
+                or item['sha256'] != info['sha256'] or info['bytes'] > BUDGET):
+            raise ValueError('Unexpected release target ' + name)
+        if target.is_file():
+            data = target.read_bytes()
+        else:
+            pieces = []
+            for rel in item['parts']:
+                piece = model / rel
+                if not piece.resolve().is_relative_to(parts) or piece.is_symlink():
+                    raise ValueError('Invalid transfer part ' + rel)
+                pieces.append(piece.read_bytes())
+            data = b''.join(pieces)
+            if item['encoding'] == 'gzip':
+                data = gzip.decompress(data)
+            elif item['encoding'] != 'raw':
+                raise ValueError('Unexpected part encoding')
+        if len(data) != info['bytes'] or hashlib.sha256(data).hexdigest() != info['sha256']:
+            raise ValueError('Incorrect delivery asset ' + name)
+        if not target.is_file():
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_bytes(data)
+        print('Verified', name, len(data), info['sha256'], flush=True)
+
 def public_files(repo):
     repo = Path(repo)
     result = []
@@ -23,6 +68,8 @@ def public_files(repo):
             raise FileNotFoundError(source)
         paths = sorted(source.rglob('*')) if source.is_dir() else [source]
         for path in paths:
+            if path.is_relative_to(repo / 'model' / 'release-parts'):
+                continue
             if path.is_symlink():
                 raise ValueError(f'Pages artifact cannot contain links: {path}')
             if path.is_file() and path.name != '.DS_Store':
@@ -45,6 +92,7 @@ def prepare(repo, output, budget=BUDGET):
         missing = [name for name in tracked if not (repo / name).is_file()]
         if missing:
             raise FileNotFoundError(f'Missing {len(missing)} tracked panorama assets: {missing}')
+    assemble_release_files(repo)
     files = public_files(repo)
     size = sum(path.stat().st_size for path in files)
     if size > budget:

@@ -23,762 +23,747 @@
   },
   "brochure": {
     "path": "./brochure/",
-    "pages": 102,
-    "images": 57,
+    "pages": 99,
+    "images": 53,
     "download_format": "Full-resolution high-quality JPEG",
     "assets": {
+      "ashley-heights-drawings.01d5792a1e2b1eb4.zip": {
+        "source": "ashley-heights-drawings.zip",
+        "bytes": 3151897,
+        "sha256": "01d5792a1e2b1eb46f6e7bfdbf5e7023da521d3021ea01ecabe9790b329aad29"
+      },
+      "ashley-heights-elevations-A3.c89de45981fd4df5.pdf": {
+        "source": "ashley-heights-elevations-A3.pdf",
+        "bytes": 274272,
+        "sha256": "c89de45981fd4df5e84249fdfe2963b342b876a16051e0c9604c0145a44ac77b"
+      },
+      "ashley-heights-house-brochure.d2bdf56b97fae1c4.pdf": {
+        "source": "ashley-heights-house-brochure.pdf",
+        "bytes": 44482265,
+        "sha256": "d2bdf56b97fae1c4540f72011532207fb52895a2daea9fbfe473f93abe529744"
+      },
       "context/site-plan.461026230c5ff6a0.png": {
         "source": "context/site-plan.png",
         "bytes": 55192,
         "sha256": "461026230c5ff6a072e9234f4a53412e427c7c58d2cb82b2f29c6fe1238f89fb"
       },
-      "context/site-plan.8547853efbd9d1e6.svg": {
+      "context/site-plan.17255e401fa36d2b.svg": {
         "source": "context/site-plan.svg",
         "bytes": 6055,
-        "sha256": "8547853efbd9d1e6967d5ee1059b4980036575ac0098a00d3fd83d42ac0eb079"
+        "sha256": "17255e401fa36d2b4e469a03ad0cbd9522a63482fdc089b512b4d4be3eca7353"
       },
-      "elevations/E.bebf9fdf25e12f17.png": {
+      "elevations/E.b6dd5b6cccb2881c.png": {
         "source": "elevations/E.png",
-        "bytes": 91247,
-        "sha256": "bebf9fdf25e12f17d8ede20716e52a3c5193387dc8836fa740c9326b4225b064"
+        "bytes": 90556,
+        "sha256": "b6dd5b6cccb2881cf1780f470ddf47ccb161f9ff3c61c5361a5cc101f2902014"
       },
-      "elevations/E.5d79e7c76b12f2d6.svg": {
+      "elevations/E.06e719058f52a5be.svg": {
         "source": "elevations/E.svg",
-        "bytes": 39597,
-        "sha256": "5d79e7c76b12f2d60c7c1df7d9b180188aeb2b6a25fbdd2dda78a73f95b5d3a9"
+        "bytes": 39806,
+        "sha256": "06e719058f52a5be4699f37f3cc7d4e06997e3ab95e7b8b7a4f038c95baebe9f"
       },
-      "elevations/N.d600203a8c311237.png": {
+      "elevations/N.e4e8ba8d48794a9a.png": {
         "source": "elevations/N.png",
-        "bytes": 100783,
-        "sha256": "d600203a8c311237401180cb8f968b399c30b26c5017020315617836b5c8ba8d"
+        "bytes": 99513,
+        "sha256": "e4e8ba8d48794a9a1694d801c265202125a7962329317cf8817873d97b845d80"
       },
-      "elevations/N.60355cfe5ffadb33.svg": {
+      "elevations/N.c7e23096f2e04ffa.svg": {
         "source": "elevations/N.svg",
-        "bytes": 50969,
-        "sha256": "60355cfe5ffadb33a2c3791e69a56c1a8bdfbfa39d993327a9ceaf6349b317ba"
+        "bytes": 50646,
+        "sha256": "c7e23096f2e04ffaa7eb6d17a1dbb3f7060addbc768c5aa8b139087149ea8ff8"
       },
-      "elevations/S.4473b93959def483.png": {
+      "elevations/S.3dbee27c587ad9e0.png": {
         "source": "elevations/S.png",
-        "bytes": 80499,
-        "sha256": "4473b93959def483c50cb308c2d3d32d58c41d909ff8f12590c44e1cae0a6126"
+        "bytes": 79932,
+        "sha256": "3dbee27c587ad9e0ec8b4aef5f8146bb0a5b794fd4123a1c8bffb50f0314c980"
       },
-      "elevations/S.c6626129c366c4bb.svg": {
+      "elevations/S.85ea00e53dde9cbf.svg": {
         "source": "elevations/S.svg",
-        "bytes": 45686,
-        "sha256": "c6626129c366c4bb735d8fd51ebf677f7875dc75852dc5e4f4538c295c584338"
+        "bytes": 44183,
+        "sha256": "85ea00e53dde9cbff18792463537e64e81aae250d6a1f7577ea9fc64ebae08da"
       },
-      "elevations/W.52b5b619fe5b2ddb.png": {
+      "elevations/W.d9e803a7ee0e0bf9.png": {
         "source": "elevations/W.png",
-        "bytes": 99875,
-        "sha256": "52b5b619fe5b2ddbf17192c30fd459a4f491a3d6b1b0ac7d6bfe14cafa7072e6"
+        "bytes": 99669,
+        "sha256": "d9e803a7ee0e0bf9dabff01407008edbddcac2205101d435027bad1ae2253566"
       },
-      "elevations/W.6a3a5210e353af16.svg": {
+      "elevations/W.61fb3c7c16a409d7.svg": {
         "source": "elevations/W.svg",
-        "bytes": 42812,
-        "sha256": "6a3a5210e353af1691d0963e42dd4eb0a8378e7e1c1e8097492131de9d50dea0"
+        "bytes": 43073,
+        "sha256": "61fb3c7c16a409d714b7ee53afcc48ae5d27edb9509dd9a434db1a6d1d3fe9ff"
       },
-      "images/2445658-3.09bafebe1caeac67.jpg": {
+      "elevations/roof.ea0b5c6011784188.png": {
+        "source": "elevations/roof.png",
+        "bytes": 91415,
+        "sha256": "ea0b5c60117841885fc305ed1de41ee5036209c10b17762aa3a093305a83edb9"
+      },
+      "elevations/roof.0f282b22579a1e4b.svg": {
+        "source": "elevations/roof.svg",
+        "bytes": 41747,
+        "sha256": "0f282b22579a1e4b22f86c88733b82c936213a6292bfdd4ecb8eaf1f2beee5c6"
+      },
+      "images/2445658-3.6b1819961d04d83f.jpg": {
         "source": "images/2445658-3.jpg",
-        "bytes": 281483,
-        "sha256": "09bafebe1caeac67e85d88e64ca22ab35123c4e3558ff6983380de37ccda0425"
+        "bytes": 465477,
+        "sha256": "6b1819961d04d83f0575c7082c9cb9ab25a5104a6fe3f7ebf9e70f1ddeba374d"
       },
-      "images/2445659-0.987491d1d29d3e6f.jpg": {
+      "images/2445659-0.8e8d0d74a433b598.jpg": {
         "source": "images/2445659-0.jpg",
-        "bytes": 309085,
-        "sha256": "987491d1d29d3e6f8f1970460d381eb94ea253729ed380f782e7a40114fc7bf5"
+        "bytes": 412235,
+        "sha256": "8e8d0d74a433b598ddde9156c1cb042a8b06b52cd9b12ced0f19655557fe5501"
       },
-      "images/2445660-0.e461ceb153ebdd7d.jpg": {
+      "images/2445660-0.2f09962d3c59a277.jpg": {
         "source": "images/2445660-0.jpg",
-        "bytes": 255695,
-        "sha256": "e461ceb153ebdd7d1ef223beb51094de27789c099868ca1693c44e59ad15425c"
+        "bytes": 476066,
+        "sha256": "2f09962d3c59a2779648e6504ab1be5a7fa160deb59563b978df7a25b09b03be"
       },
-      "images/2445661-0.5c66bab461ce2edb.jpg": {
+      "images/2445661-0.692aacaf04827746.jpg": {
         "source": "images/2445661-0.jpg",
-        "bytes": 412835,
-        "sha256": "5c66bab461ce2edb565cca66b3cac0df54e5d102acb356a738382b93214e3ea3"
+        "bytes": 526391,
+        "sha256": "692aacaf04827746815c7fcda5378031d752b7526b3ae41a49f3e43f42dd542a"
       },
-      "images/2445662-0.d6776f1653e8a8b5.jpg": {
+      "images/2445662-0.02f69601fcd8626f.jpg": {
         "source": "images/2445662-0.jpg",
-        "bytes": 413017,
-        "sha256": "d6776f1653e8a8b54203876b2351fb71ce3737d96788c23e1497f4154e902a4a"
+        "bytes": 517508,
+        "sha256": "02f69601fcd8626fc8a5156173d8bcdbb42e3aae26c55c5721e3e10702356559"
       },
-      "images/2445664-0.f04a6e70194f0d81.jpg": {
+      "images/2445664-0.f7aacce919f1434f.jpg": {
         "source": "images/2445664-0.jpg",
-        "bytes": 329362,
-        "sha256": "f04a6e70194f0d818c5bc62aac9f12139ea0e4b82c287a3ab658ed32ee4cca97"
+        "bytes": 558706,
+        "sha256": "f7aacce919f1434fc9a4d37bb1cd975df14c4ca1b980777b0a747a81feed5177"
       },
-      "images/2445666-0.900ce87be4c8da4c.jpg": {
+      "images/2445666-0.5e43f3b70482d30e.jpg": {
         "source": "images/2445666-0.jpg",
-        "bytes": 355206,
-        "sha256": "900ce87be4c8da4c42f725390ffd2a223e668a6bd0c10d6bd75bd27f91080086"
+        "bytes": 485502,
+        "sha256": "5e43f3b70482d30e1acc9c15e4e7cea9e19b227b16f3c27cff0d7e42514f0d36"
       },
-      "images/2445670-3.b9d9c32a766bcff2.jpg": {
+      "images/2445670-3.154e06bbe7394bfd.jpg": {
         "source": "images/2445670-3.jpg",
-        "bytes": 250160,
-        "sha256": "b9d9c32a766bcff2963a2c18c9171022c0b1fadaf3e317be59b7efead7c2d87c"
+        "bytes": 424435,
+        "sha256": "154e06bbe7394bfd647a3257c57ceee4e0c1aa89e29955b477573722dd6fab33"
       },
-      "images/2445671-0.152654fcbd1cabe0.jpg": {
+      "images/2445671-0.265c1665adffbf19.jpg": {
         "source": "images/2445671-0.jpg",
-        "bytes": 447610,
-        "sha256": "152654fcbd1cabe04bfd35da492b3fafab73b09f87cd434b9a76d5200068c4d3"
+        "bytes": 579866,
+        "sha256": "265c1665adffbf1926f4c0b9bf9bada002cc281b6579168c2f34beb74fbe9345"
       },
-      "images/2445672-0.1be2d785f11789b3.jpg": {
+      "images/2445672-0.1fd4012962d1deff.jpg": {
         "source": "images/2445672-0.jpg",
-        "bytes": 312147,
-        "sha256": "1be2d785f11789b3e1e66a8108f9a3aa130f8cb3c71de4049419e673b19eb2d2"
+        "bytes": 493162,
+        "sha256": "1fd4012962d1deff487ecdd31d490a2ecb180ba23d8f87fdef6888f12ec343df"
       },
-      "images/2445673-0.06ada70ac782c3dd.jpg": {
+      "images/2445673-0.2787557644d92602.jpg": {
         "source": "images/2445673-0.jpg",
-        "bytes": 318655,
-        "sha256": "06ada70ac782c3ddde364b038bf5d28a6559e7a9b4c4367418e00bf6a5c35b79"
+        "bytes": 488909,
+        "sha256": "2787557644d926021ca0748d7b7ac7604952aed08c4df9267d3821247f285892"
       },
-      "images/2445675-0.9c4b7ae37e00a5de.jpg": {
+      "images/2445675-0.4cf3f10bf6303fc8.jpg": {
         "source": "images/2445675-0.jpg",
-        "bytes": 392019,
-        "sha256": "9c4b7ae37e00a5de889e6c9560e148c54e3d2a8f0dcccee19ad36b655c37b2e3"
+        "bytes": 541736,
+        "sha256": "4cf3f10bf6303fc80cf57f1813a43a86361e1c4388bdb845ae5af58f3cf9d838"
       },
-      "images/2445676-0.a8befbb5f5367f1d.jpg": {
+      "images/2445676-0.8679f66db3dffaf1.jpg": {
         "source": "images/2445676-0.jpg",
-        "bytes": 287057,
-        "sha256": "a8befbb5f5367f1d78438f2393d5987d9aa262207694b525471acf234f5071fb"
+        "bytes": 443204,
+        "sha256": "8679f66db3dffaf18d1579ea1fa29e4c3b7b36f43a11bb0dc939f00b74d56b7a"
       },
-      "images/2445677-0.784c951be5e0e2de.jpg": {
+      "images/2445677-0.4bf4e031d6a86299.jpg": {
         "source": "images/2445677-0.jpg",
-        "bytes": 443078,
-        "sha256": "784c951be5e0e2de8778e681b9bed114d5a1d317ae5a6a6199ed21a30d797da2"
+        "bytes": 436817,
+        "sha256": "4bf4e031d6a86299535854221d79546b82bf3c5ba545f16f7cc7ac4b459a8aa2"
       },
-      "images/2445679-0.707ee00cb2115ade.jpg": {
+      "images/2445679-0.3f8daa0156d516a8.jpg": {
         "source": "images/2445679-0.jpg",
-        "bytes": 334549,
-        "sha256": "707ee00cb2115ade058c592bc3ad1a27be96b615e777a6c22d1cd157e7e11cc4"
+        "bytes": 525078,
+        "sha256": "3f8daa0156d516a85c2317f50a53a982dddf4c347ace73032afd422e9e0b861d"
       },
-      "images/aerial-neighbourhood.db34435d80eac2b8.jpg": {
-        "source": "images/aerial-neighbourhood.jpg",
-        "bytes": 399994,
-        "sha256": "db34435d80eac2b8e6a823b8b5a1ded2e32942f5cc3283af222d3abe5ae03f0c"
-      },
-      "images/aerial-plot.579b7f4cc0d2faa4.jpg": {
+      "images/aerial-plot.43c08e15ce24a8c2.jpg": {
         "source": "images/aerial-plot.jpg",
-        "bytes": 614990,
-        "sha256": "579b7f4cc0d2faa48453eeda1264ed1fe50d12745af5101dfda889e07da89ca0"
+        "bytes": 1205141,
+        "sha256": "43c08e15ce24a8c2fd43337a078f6176b3397714e482b458797357ce7cbd014f"
       },
-      "images/aerial-rear.b85f22f9b530823c.jpg": {
+      "images/aerial-rear.4f3a52d1e5b86191.jpg": {
         "source": "images/aerial-rear.jpg",
-        "bytes": 651379,
-        "sha256": "b85f22f9b530823c5d853a2dfb73d6805c7d6d73a7f5e3817e0f147989e5274d"
+        "bytes": 1277502,
+        "sha256": "4f3a52d1e5b8619158a81a6204233ce30f781a24039509e32e209dc048b11e42"
       },
-      "images/east-exterior.d5f955323e072db2.jpg": {
+      "images/east-exterior.38372ea7029f2348.jpg": {
         "source": "images/east-exterior.jpg",
-        "bytes": 1046951,
-        "sha256": "d5f955323e072db24c37aab3def2de8f3cbc05defcc4d0a66c58cddac97df69a"
+        "bytes": 1274882,
+        "sha256": "38372ea7029f2348f4e0d9bf0656e32566d2eae694704f80e03803b9e12e48fb"
       },
-      "images/proposal-basement-bar-and-games-room.2026bd0cb354f6d9.jpg": {
+      "images/proposal-basement-bar-and-games-room.aaf0bd52d2fe5ecf.jpg": {
         "source": "images/proposal-basement-bar-and-games-room.jpg",
-        "bytes": 276936,
-        "sha256": "2026bd0cb354f6d9effe663dfe6540310d0459b89326a223ecd0c02332ee8611"
+        "bytes": 427092,
+        "sha256": "aaf0bd52d2fe5ecf137b57476bc80ea10b61e96388b6427d01138c54a8d64b1a"
       },
-      "images/proposal-basement-bar.94d61101d807725d.jpg": {
+      "images/proposal-basement-bar.9a49232eee1999d9.jpg": {
         "source": "images/proposal-basement-bar.jpg",
-        "bytes": 308888,
-        "sha256": "94d61101d807725d35965d6878e9bec7ea6a40f39b1cfd332da472ade77c4aa5"
+        "bytes": 457662,
+        "sha256": "9a49232eee1999d909d0ee5a1a554c640585404109672e5adef3031856350095"
       },
-      "images/proposal-basement-cinema.4d4a42f0680398b2.jpg": {
+      "images/proposal-basement-cinema.2e3fd3b5f954b529.jpg": {
         "source": "images/proposal-basement-cinema.jpg",
-        "bytes": 189002,
-        "sha256": "4d4a42f0680398b2f41db597178ff505798e46004ebefe57c1c85747e01b9e24"
+        "bytes": 500081,
+        "sha256": "2e3fd3b5f954b52910a0d8a7c420477a29ed9c6fa0fffc3223ecc40667d67c6e"
       },
-      "images/proposal-eaves-storage.2f5b2913921634d3.jpg": {
-        "source": "images/proposal-eaves-storage.jpg",
-        "bytes": 156127,
-        "sha256": "2f5b2913921634d32c88fea8c957cb7fc8aa290cde37f26544779006588c2845"
-      },
-      "images/proposal-expanded-garden-pavilion.c9a0c1743cf7aca1.jpg": {
+      "images/proposal-expanded-garden-pavilion.d3ecbd3094d10aa2.jpg": {
         "source": "images/proposal-expanded-garden-pavilion.jpg",
-        "bytes": 648507,
-        "sha256": "c9a0c1743cf7aca161a812c75ca680a96dbeb2d3ce89d0fec06240663c980756"
+        "bytes": 932853,
+        "sha256": "d3ecbd3094d10aa2390e159323182f61b33d384c646ca000ab5e2264bc92d6c9"
       },
-      "images/proposal-garden-living-and-dining.bf59c1b36a147ed6.jpg": {
+      "images/proposal-garden-living-and-dining.c13755a9edc3966a.jpg": {
         "source": "images/proposal-garden-living-and-dining.jpg",
-        "bytes": 499146,
-        "sha256": "bf59c1b36a147ed68dddfc022e888e001b305d80aaa8818d38351943c67a54f2"
+        "bytes": 648453,
+        "sha256": "c13755a9edc3966aa36c3ca0b31545ae058c1e95b3dab26d22e960d5761a3fd3"
       },
-      "images/proposal-garden-workshop.fa3b89de909fd4bf.jpg": {
+      "images/proposal-garden-workshop.bcaef91281ddd186.jpg": {
         "source": "images/proposal-garden-workshop.jpg",
-        "bytes": 236246,
-        "sha256": "fa3b89de909fd4bf4274d41bbdb723219f3da3fdccf6ba88fbc99addb24ba515"
+        "bytes": 445087,
+        "sha256": "bcaef91281ddd1862ce92da73ec3fc0b2f0d8ef981350ec4c0c802053db2adcc"
       },
-      "images/proposal-gym.6d3e90ad5021e904.jpg": {
+      "images/proposal-gym.4d2291746584fa7c.jpg": {
         "source": "images/proposal-gym.jpg",
-        "bytes": 227771,
-        "sha256": "6d3e90ad5021e90477188f89366b8b5c6c1721641daf3435dae67ee836c91579"
+        "bytes": 452149,
+        "sha256": "4d2291746584fa7c256cabf505dd3f1535ee34d8fb0c02400bcf5b9da5706265"
       },
-      "images/proposal-landing-library.fe74220657d46b80.jpg": {
+      "images/proposal-landing-library.b569ddfd9e4be5fa.jpg": {
         "source": "images/proposal-landing-library.jpg",
-        "bytes": 587196,
-        "sha256": "fe74220657d46b8011910992a539a5fcd028367ed1a03a014460a4b698f7e559"
+        "bytes": 864346,
+        "sha256": "b569ddfd9e4be5fa378c8867520f5202863526061f1181eb005b94f6d95ed39f"
       },
-      "images/proposal-level-loft-arrival.0211d931971fadd0.jpg": {
+      "images/proposal-level-loft-arrival.1e0a3c71441021a3.jpg": {
         "source": "images/proposal-level-loft-arrival.jpg",
-        "bytes": 278509,
-        "sha256": "0211d931971fadd01503f29f46db2f94bc58864af6faed502f50173ac12cc97e"
+        "bytes": 431438,
+        "sha256": "1e0a3c71441021a38f8b8cbe2fd031b07a814bc066f408f3d1d02c7fd2edff46"
       },
-      "images/proposal-loft-creative-studio.c55570c8f5a4d0ee.jpg": {
+      "images/proposal-loft-creative-studio.154dbac4426140c5.jpg": {
         "source": "images/proposal-loft-creative-studio.jpg",
-        "bytes": 333837,
-        "sha256": "c55570c8f5a4d0ee096ca1962253a364de7268e71c6d468e54d645dd1a1eccdc"
+        "bytes": 487459,
+        "sha256": "154dbac4426140c5c0970736b8ebd7ab65872505ea070b18b4168b28ed626218"
       },
-      "images/proposal-loft-ensuite.99a77016a695b4ff.jpg": {
-        "source": "images/proposal-loft-ensuite.jpg",
-        "bytes": 242796,
-        "sha256": "99a77016a695b4ff154f6bd819257a5133fbef806567894285f1f5b81872bb53"
+      "images/proposal-loft-storage-access.95ce7c519ea95cc3.jpg": {
+        "source": "images/proposal-loft-storage-access.jpg",
+        "bytes": 366368,
+        "sha256": "95ce7c519ea95cc3ea8385aac9a879416346aa28c4f49c26c2dbc850837e8824"
       },
-      "images/proposal-loft-studio-and-lounge.9387125b71857d24.jpg": {
+      "images/proposal-loft-storage.3c9d507356c4b27e.jpg": {
+        "source": "images/proposal-loft-storage.jpg",
+        "bytes": 347354,
+        "sha256": "3c9d507356c4b27edd9c50035e005e655d20a89dbfbfb15b87d7282b6a8f9bd2"
+      },
+      "images/proposal-loft-studio-and-lounge.c5b264b9a7fbbaf8.jpg": {
         "source": "images/proposal-loft-studio-and-lounge.jpg",
-        "bytes": 287036,
-        "sha256": "9387125b71857d2477287cec4160cef6b95b4a619cf5e5fea003cb8de5b2776d"
+        "bytes": 463195,
+        "sha256": "c5b264b9a7fbbaf8aeb19bc7842e538f4e051408302d70e2f53f37876d5cc02c"
       },
-      "images/proposal-lounge-front-outlook.c18a305a64c2b352.jpg": {
-        "source": "images/proposal-lounge-front-outlook.jpg",
-        "bytes": 300408,
-        "sha256": "c18a305a64c2b3520111d1c406961bea938d2f70bcaa31afac95fdcef9c3f6c9"
-      },
-      "images/proposal-new-double-garage.69981ba9df457a4b.jpg": {
+      "images/proposal-new-double-garage.27ab52e90db853fe.jpg": {
         "source": "images/proposal-new-double-garage.jpg",
-        "bytes": 144233,
-        "sha256": "69981ba9df457a4b1212eb154276f067dd9e7aa45f6fe344018874741c30c754"
+        "bytes": 391765,
+        "sha256": "27ab52e90db853fe1e1520fcc4a081866b97329410d84f531f06e167cd0dc764"
       },
-      "images/proposal-new-dressing-room.ba0dd09cbd211e36.jpg": {
+      "images/proposal-new-dressing-room.0e5d866c491d5259.jpg": {
         "source": "images/proposal-new-dressing-room.jpg",
-        "bytes": 450740,
-        "sha256": "ba0dd09cbd211e3638b9b62ff066e1e73b24a7451d0fdf88a289b2291415c4e7"
+        "bytes": 581308,
+        "sha256": "0e5d866c491d5259b0954afb96984ea05dad1d9a6a16ccd89ee7144dd20b4432"
       },
-      "images/proposal-new-entrance-gallery.b278e5dd1818343f.jpg": {
+      "images/proposal-new-entrance-gallery.d86dbbd772780697.jpg": {
         "source": "images/proposal-new-entrance-gallery.jpg",
-        "bytes": 329722,
-        "sha256": "b278e5dd1818343f8ba1b8fccb35b9d6b7d7b9304e23b1c1a87739bf917e37b8"
+        "bytes": 506319,
+        "sha256": "d86dbbd7727806976d753aaae561a14e24e63814f2859f2861ef4c7793bceb5c"
       },
-      "images/proposal-new-loft-landing.abe307753d58dd36.jpg": {
-        "source": "images/proposal-new-loft-landing.jpg",
-        "bytes": 266140,
-        "sha256": "abe307753d58dd3615bf07ad14172d6e2ed321696cffb2bb6d5fb73d1add5b14"
-      },
-      "images/proposal-new-loft-studio.fe7405779b3d38af.jpg": {
-        "source": "images/proposal-new-loft-studio.jpg",
-        "bytes": 225347,
-        "sha256": "fe7405779b3d38afab1a0ef50188e001710d5c80b1595a573d1f5be1abd181a7"
-      },
-      "images/proposal-new-principal-bathroom.cd808cd4fd807c18.jpg": {
+      "images/proposal-new-principal-bathroom.cb57be9133ed3902.jpg": {
         "source": "images/proposal-new-principal-bathroom.jpg",
-        "bytes": 339511,
-        "sha256": "cd808cd4fd807c18a062ff2a73744a944ae8e15d11a03a258a8b66f8e12e07d4"
+        "bytes": 536943,
+        "sha256": "cb57be9133ed390239ac32b576bb8587c8dec58e99c1e42a76e9be9285c11c9a"
       },
-      "images/proposal-new-principal-suite.de27ab0566dba718.jpg": {
+      "images/proposal-new-principal-suite.b642813ea7c2b24a.jpg": {
         "source": "images/proposal-new-principal-suite.jpg",
-        "bytes": 385826,
-        "sha256": "de27ab0566dba718879c9c1c9465fd5bc326b7ba90d95d1ed9e5c9958fa6fc7f"
+        "bytes": 481802,
+        "sha256": "b642813ea7c2b24afe4596c24a4f4de191cfff952ca261d52cb954aa0c492134"
       },
-      "images/proposal-new-stair-gallery.41643ed62268b5cd.jpg": {
+      "images/proposal-new-stair-gallery.ecb15c2e5e4bd8f0.jpg": {
         "source": "images/proposal-new-stair-gallery.jpg",
-        "bytes": 261051,
-        "sha256": "41643ed62268b5cda517418337ae9304faa6291e8706c09a5cbc570eb21a78a2"
+        "bytes": 434818,
+        "sha256": "ecb15c2e5e4bd8f075d3f1887e568700c7cc80e3e6c7f05226f2424f520cc89e"
       },
-      "images/proposal-old-house-loft-stair.bbab07bf36d8ae30.jpg": {
+      "images/proposal-old-house-loft-stair.a56e3de141cc624d.jpg": {
         "source": "images/proposal-old-house-loft-stair.jpg",
-        "bytes": 221738,
-        "sha256": "bbab07bf36d8ae30f8705c7c688aed5c8f7576c6a11dbab6ca8ad6ba0b5529f0"
+        "bytes": 353529,
+        "sha256": "a56e3de141cc624d1d776098926f4cec62f8ce28d1ac59dc1c8f6c84beccc0b2"
       },
-      "images/proposal-original-balcony.63c0ea31495cc5dd.jpg": {
+      "images/proposal-original-balcony.0afb357a4479af43.jpg": {
         "source": "images/proposal-original-balcony.jpg",
-        "bytes": 839106,
-        "sha256": "63c0ea31495cc5dd110ca261cd60698462b1b327a495be9a1b1e945bfbdfdb8f"
+        "bytes": 1024204,
+        "sha256": "0afb357a4479af43b1d9cf62e99ac436b12cc628c9c9034273008ea9a575d628"
       },
-      "images/proposal-original-bedroom-ensuite.89f7d196cb42c51a.jpg": {
+      "images/proposal-original-bedroom-ensuite.fa3c95a189a92bb0.jpg": {
         "source": "images/proposal-original-bedroom-ensuite.jpg",
-        "bytes": 265757,
-        "sha256": "89f7d196cb42c51ae5c2bd56fe0075356bc7bd9e84da9cff9f3a675a7ed5f505"
+        "bytes": 394700,
+        "sha256": "fa3c95a189a92bb0187ee8ee1abd8a19de40852ea7d25eb9da2a04c0056b8a86"
       },
-      "images/proposal-pool-hot-tub-area.37e9ba04a8c44a68.jpg": {
+      "images/proposal-pool-hot-tub-area.186cad6b29be7c1f.jpg": {
         "source": "images/proposal-pool-hot-tub-area.jpg",
-        "bytes": 1055541,
-        "sha256": "37e9ba04a8c44a6820abed63743c2fe9eacaa08c021a76d17e23a9f088c8dcd6"
+        "bytes": 1194903,
+        "sha256": "186cad6b29be7c1f98a34b52318fbf88947e20516c8cd2c550bdfe05ab4fea22"
       },
-      "images/proposal-pool-terrace.79e325c13909d356.jpg": {
+      "images/proposal-pool-terrace.f0bcf9c944eb3a6c.jpg": {
         "source": "images/proposal-pool-terrace.jpg",
-        "bytes": 691391,
-        "sha256": "79e325c13909d35668213e8061b4cdbd8cebcc64a01c75cc6abd3240d8ba7363"
+        "bytes": 951589,
+        "sha256": "f0bcf9c944eb3a6c3a89208aa02fba4eecba11b369bfcfc944bb43a5595b353c"
       },
-      "images/proposal-prep-kitchen.3e37c963de47e7c6.jpg": {
+      "images/proposal-prep-kitchen.d7cfbd2e164d96a1.jpg": {
         "source": "images/proposal-prep-kitchen.jpg",
-        "bytes": 584333,
-        "sha256": "3e37c963de47e7c68f920049d79dc8eb483ee7a0070dbdd54b5b0528e0816ee9"
+        "bytes": 501797,
+        "sha256": "d7cfbd2e164d96a121e1c186eba5df7a8fb0a5b44f97a526a620a7ff4ae45096"
       },
-      "images/proposal-principal-study.0ca1c7ff55d71098.jpg": {
+      "images/proposal-principal-study.52b2b395057788f7.jpg": {
         "source": "images/proposal-principal-study.jpg",
-        "bytes": 512697,
-        "sha256": "0ca1c7ff55d71098d6a975f5416167c8d870d91585b8bf078504174d0d865db5"
+        "bytes": 596372,
+        "sha256": "52b2b395057788f77147243e9eed6044b38ad79bd04c67100b2678d9859a2c15"
       },
-      "images/proposal-shared-roof-terrace.5f1e6ce8034e1d17.jpg": {
+      "images/proposal-shared-roof-terrace.29f1484764de8f99.jpg": {
         "source": "images/proposal-shared-roof-terrace.jpg",
-        "bytes": 800667,
-        "sha256": "5f1e6ce8034e1d1777ced5b6ffbfc5cff24439ba946c1a50841b61a48809d7d6"
+        "bytes": 893804,
+        "sha256": "29f1484764de8f9994c2f07cac604d7a391cf677265d9377286fcff49651f24a"
       },
-      "images/proposal-side-south-ensuite.2c6f36802cea13ea.jpg": {
+      "images/proposal-side-south-ensuite.40728c3ecc3121e8.jpg": {
         "source": "images/proposal-side-south-ensuite.jpg",
-        "bytes": 349754,
-        "sha256": "2c6f36802cea13eaf31ce2ee6965d77b139462a7175b3c9b3755a29cbddb3250"
+        "bytes": 465495,
+        "sha256": "40728c3ecc3121e820f2e7aab00abdf1a6651c25e9e8233e2c4c2f3c3b20d514"
       },
-      "images/proposal-upstairs-family-lounge.96048a82277ebe93.jpg": {
+      "images/proposal-upstairs-family-lounge.9fb2041cfb097fac.jpg": {
         "source": "images/proposal-upstairs-family-lounge.jpg",
-        "bytes": 191678,
-        "sha256": "96048a82277ebe93ce0c5d883c60714569ed24e8d967a9053c59aec16b567ef7"
+        "bytes": 400837,
+        "sha256": "9fb2041cfb097fac2ffa95c87d68c0615f0b4548b0996c1378cd2f4f66388546"
       },
-      "images/proposal-utility.79ad00083b204080.jpg": {
+      "images/proposal-utility.4588b346e1c16557.jpg": {
         "source": "images/proposal-utility.jpg",
-        "bytes": 537400,
-        "sha256": "79ad00083b204080d430794bd3058ad4792cc5a01e3564eb59b04b1451f0a3b5"
+        "bytes": 674242,
+        "sha256": "4588b346e1c16557dda189e237ee93fdf6895f1ef8ad2c1018eb6a61ea6abbd5"
       },
-      "images/proposal-workshop-approach.0ecf5e4332a92756.jpg": {
+      "images/proposal-workshop-approach.aa070a9c802b337d.jpg": {
         "source": "images/proposal-workshop-approach.jpg",
-        "bytes": 339588,
-        "sha256": "0ecf5e4332a9275622a874088c6686f4e89368a474d99511b519af4b666f73d8"
+        "bytes": 736112,
+        "sha256": "aa070a9c802b337da4aedf87d9b68bf6e4b8f4885c128790db25f6a592e45484"
       },
-      "images/rear-exterior.e9fc782ffde6a2e0.jpg": {
+      "images/rear-exterior.5ad550857a2f3a86.jpg": {
         "source": "images/rear-exterior.jpg",
-        "bytes": 702928,
-        "sha256": "e9fc782ffde6a2e0316d503b2be65c0b737705fdb05a337a540e5336f1555679"
+        "bytes": 840494,
+        "sha256": "5ad550857a2f3a86c80f7a8facdbe6b281344c267f8c845d95edcbe34ac1e2f5"
       },
-      "images/street-approach.2f3fb15f7c2cf5a6.jpg": {
+      "images/street-approach.8a384869c1c935ee.jpg": {
         "source": "images/street-approach.jpg",
-        "bytes": 412466,
-        "sha256": "2f3fb15f7c2cf5a67c4754ebfadec3ff9c00c09c42c5c77aea486f2254634f69"
+        "bytes": 812768,
+        "sha256": "8a384869c1c935eec9ea5bd2fb21c6778a6d452451feafcf7979408a384025ea"
       },
-      "images/turning-head.4dd9122ab5457336.jpg": {
+      "images/turning-head.5873b1371d059660.jpg": {
         "source": "images/turning-head.jpg",
-        "bytes": 533843,
-        "sha256": "4dd9122ab5457336ff876c56ab18ead5d275dba4ed903a1248daed5a95348c8f"
+        "bytes": 804771,
+        "sha256": "5873b1371d0596609deb720ad1581a66b2f05f69adadaf3581a3d4e27a149051"
       },
-      "images/west-exterior.d88b8e59e80230a7.jpg": {
+      "images/west-exterior.3ea730382b54e342.jpg": {
         "source": "images/west-exterior.jpg",
-        "bytes": 808423,
-        "sha256": "d88b8e59e80230a74372af8a1a632673c606161221c481301c004143f967c33c"
+        "bytes": 1141048,
+        "sha256": "3ea730382b54e342356337a6b8889f6523b97d656d449d3a9b5245e9a8fe7d74"
       },
       "plans/compact-basement.77e2d1a4f4ca6830.png": {
         "source": "plans/compact-basement.png",
         "bytes": 89520,
         "sha256": "77e2d1a4f4ca6830ea644a9de738f9856fa3b067574f940f3953ec38ae8af9f4"
       },
-      "plans/compact-basement.e0b38cbe3f496921.svg": {
+      "plans/compact-basement.a85f2269a41a91eb.svg": {
         "source": "plans/compact-basement.svg",
         "bytes": 156423,
-        "sha256": "e0b38cbe3f496921bda916cf59bb30de1dcef78e139e1c5fcb4921d7d3e36a97"
+        "sha256": "a85f2269a41a91eb8b02e840a3ef3fd5315d1854e01abb469438a7b24e78b901"
       },
-      "plans/compact-first.125f0d064c834eee.png": {
+      "plans/compact-first.ff330d1ca802abed.png": {
         "source": "plans/compact-first.png",
-        "bytes": 245579,
-        "sha256": "125f0d064c834eeecd58f1f05f61b2668317629a31e2f61aa583a678e7764499"
+        "bytes": 245679,
+        "sha256": "ff330d1ca802abed13a1d699e89275cbbd26d16033d72cd3e24dca85cee0cb32"
       },
-      "plans/compact-first.489cf38fc10c40ed.svg": {
+      "plans/compact-first.22db5a51bb75c1b8.svg": {
         "source": "plans/compact-first.svg",
-        "bytes": 834308,
-        "sha256": "489cf38fc10c40ed7b88c32bb0b007615789d3c819aefca64c6c8c1c34276a63"
+        "bytes": 835115,
+        "sha256": "22db5a51bb75c1b8513fb0ad7a4d68af9e269e69336912364d70ce52aec9fc0f"
       },
-      "plans/compact-ground.e2a9412b95f780de.png": {
+      "plans/compact-ground.c83cb300032bd20f.png": {
         "source": "plans/compact-ground.png",
-        "bytes": 227705,
-        "sha256": "e2a9412b95f780dedfec4ee22267f8ebb8315b3f7f3e37428aa4be01b2d1232c"
+        "bytes": 228773,
+        "sha256": "c83cb300032bd20f25e311cc4524e28545b71c099ce4e2ddf5358eb04e02f4d6"
       },
-      "plans/compact-ground.2e27ad5d08f4062a.svg": {
+      "plans/compact-ground.eca552121b8d2e37.svg": {
         "source": "plans/compact-ground.svg",
-        "bytes": 613981,
-        "sha256": "2e27ad5d08f4062ada3ce7ed20ce6b64a5fe89da11a7c585f8b35bd9343bedc6"
+        "bytes": 567105,
+        "sha256": "eca552121b8d2e37cb2945a9d7da6362d54b136d70ad1f996aa98ccd998faccf"
       },
-      "plans/compact-loft.45a6ebd106c12276.png": {
+      "plans/compact-loft.bbdfe6b1d81594d8.png": {
         "source": "plans/compact-loft.png",
-        "bytes": 104438,
-        "sha256": "45a6ebd106c12276c626a1ec9a26e0aa8228e101976ef1ecc665b6c43f620866"
+        "bytes": 96047,
+        "sha256": "bbdfe6b1d81594d80981042b3824c74aed06dd1024469a85b0ca472e5ea3826d"
       },
-      "plans/compact-loft.7abb2306703e59f0.svg": {
+      "plans/compact-loft.5d6626b35dbee51a.svg": {
         "source": "plans/compact-loft.svg",
-        "bytes": 118937,
-        "sha256": "7abb2306703e59f0ff0be55adba43c8b0d951cb120ffb0bfd4da42ba34869cc1"
+        "bytes": 82617,
+        "sha256": "5d6626b35dbee51a7dc3c7c7c0a181b3cf11965431f4cbfdcb165a99030bc98b"
       },
       "room-plans/room-01.a763868c9884ba89.png": {
         "source": "room-plans/room-01.png",
         "bytes": 38580,
         "sha256": "a763868c9884ba8910880ec0e1edddcf379b3412d563aa506003438b052ba68f"
       },
-      "room-plans/room-01.5767c70ee562f611.svg": {
+      "room-plans/room-01.a7770c6426f89f74.svg": {
         "source": "room-plans/room-01.svg",
         "bytes": 37142,
-        "sha256": "5767c70ee562f611ccf04869394e5947f3121626fff48e61d215f2e23d145988"
+        "sha256": "a7770c6426f89f74429dd40cbcb9b56b97820d541b753c0bf93697d7f6aee08e"
       },
       "room-plans/room-02.7ed2fb8f431129cf.png": {
         "source": "room-plans/room-02.png",
         "bytes": 115477,
         "sha256": "7ed2fb8f431129cf57ef5561ccdc2747911f0d8b74260da33555e7f0993ff10a"
       },
-      "room-plans/room-02.01f8542a1b1677db.svg": {
+      "room-plans/room-02.a4ff46574962de69.svg": {
         "source": "room-plans/room-02.svg",
         "bytes": 183572,
-        "sha256": "01f8542a1b1677db89e5312a81bfd71b4f896bfe53c5858cb6961f68df7c2bb9"
+        "sha256": "a4ff46574962de69d6008998fcbfcb3d4bf167c400e9030eb2bb54f31b2bb03a"
       },
-      "room-plans/room-03.260e601c4b11b4bd.png": {
+      "room-plans/room-03.ca04ff3909e879d8.png": {
         "source": "room-plans/room-03.png",
-        "bytes": 59261,
-        "sha256": "260e601c4b11b4bdf59c75dbd6486fd58bb0b5f063773bcf92e60a17789bae19"
+        "bytes": 61198,
+        "sha256": "ca04ff3909e879d82ef17116a5ba90126517d2a73ead72850ec85fe69baa8124"
       },
-      "room-plans/room-03.6ebb16af65d09d1d.svg": {
+      "room-plans/room-03.92d91156244e23ee.svg": {
         "source": "room-plans/room-03.svg",
-        "bytes": 46023,
-        "sha256": "6ebb16af65d09d1d0330ca843b3b22f56c04d53e78e34efd90c542a28a89da15"
+        "bytes": 43270,
+        "sha256": "92d91156244e23eebac2ac34476adcc1e1a186b9b03fc428697b3db37a667e1b"
       },
       "room-plans/room-04.c3cdf1f9e8c55413.png": {
         "source": "room-plans/room-04.png",
         "bytes": 38460,
         "sha256": "c3cdf1f9e8c5541371fb2f91ef9ab550d44d859853889fceaa9be8a51a6ee26a"
       },
-      "room-plans/room-04.45ef5225467869c5.svg": {
+      "room-plans/room-04.f23fef0c7e5c740d.svg": {
         "source": "room-plans/room-04.svg",
         "bytes": 17527,
-        "sha256": "45ef5225467869c5050c63950b541b50e895d87e8b826f9728200a43c9af22a8"
+        "sha256": "f23fef0c7e5c740d4ab2937f36d34b4f923a762e354339f9dc51f70e5b014536"
       },
       "room-plans/room-05.ceb7fb389af4cd76.png": {
         "source": "room-plans/room-05.png",
         "bytes": 71214,
         "sha256": "ceb7fb389af4cd761bb5cf111bac7358013e0e52d8bc468ca565cc287293dcb5"
       },
-      "room-plans/room-05.2911966c34e79c96.svg": {
+      "room-plans/room-05.55bb7c665bb8bdfa.svg": {
         "source": "room-plans/room-05.svg",
         "bytes": 89193,
-        "sha256": "2911966c34e79c967b78cc22a2e07b668b3cbf855e9740c907fb59b5fd319bcc"
+        "sha256": "55bb7c665bb8bdfa32870b4737e4b3be2503ee6fce81477db22d0176e9b29d31"
       },
       "room-plans/room-06.129f100f18bc2c3d.png": {
         "source": "room-plans/room-06.png",
         "bytes": 42469,
         "sha256": "129f100f18bc2c3d404e9c59e16f38498f6e0330343177a36a78901734a2fa8b"
       },
-      "room-plans/room-06.534c706e8ec984bf.svg": {
+      "room-plans/room-06.1e30d77b34952375.svg": {
         "source": "room-plans/room-06.svg",
         "bytes": 77468,
-        "sha256": "534c706e8ec984bf4f07a41bf92bc044583bb264becf3cd8f39774c7ee79678a"
+        "sha256": "1e30d77b349523753e668b8fd19bf94e9291a1a4dcdeeb1337c0ae6673a70ca0"
       },
       "room-plans/room-07.30479d5ab05cbb1d.png": {
         "source": "room-plans/room-07.png",
         "bytes": 46929,
         "sha256": "30479d5ab05cbb1db5778b6c2d5b84a86e478a2901af75b40d346e00faa8a5c6"
       },
-      "room-plans/room-07.5db46c971843a9ee.svg": {
+      "room-plans/room-07.ab875ff67d81e86c.svg": {
         "source": "room-plans/room-07.svg",
         "bytes": 44757,
-        "sha256": "5db46c971843a9ee489387034e701b701e454face9f28ea671e090c2407575f3"
+        "sha256": "ab875ff67d81e86c9640273992896007ac8bfce4f04862a8265f0603474dac73"
       },
       "room-plans/room-08.2c4cf108d67c657e.png": {
         "source": "room-plans/room-08.png",
         "bytes": 50446,
         "sha256": "2c4cf108d67c657e9d37a53bfc72e9ea18cb204647155ca761ea3ecc89a096cf"
       },
-      "room-plans/room-08.1d98873ff0c7ddcd.svg": {
+      "room-plans/room-08.5127a1758896ab9f.svg": {
         "source": "room-plans/room-08.svg",
         "bytes": 58414,
-        "sha256": "1d98873ff0c7ddcd87b5f72eadca902348c68a01ad8cc2ec8fd48f3cbef856ef"
+        "sha256": "5127a1758896ab9f679f2571243a46dc758db43b60c81eab12d9aec3ef68735a"
       },
       "room-plans/room-09.f33a0b09db3384bf.png": {
         "source": "room-plans/room-09.png",
         "bytes": 39388,
         "sha256": "f33a0b09db3384bf0367ba67d0e143ac2ee3f9b1b899c11e41acf2dc84d8b18c"
       },
-      "room-plans/room-09.fd06fe65c0888f94.svg": {
+      "room-plans/room-09.8b4fa158c3a363f0.svg": {
         "source": "room-plans/room-09.svg",
         "bytes": 22319,
-        "sha256": "fd06fe65c0888f94de631003b49f1ad37978b02130fbdbd6744300d4f8c19bf1"
+        "sha256": "8b4fa158c3a363f0ee97911e5f282279a13c7dec8aadcdbc40563a22adb545da"
       },
       "room-plans/room-10.cfbcec3579427016.png": {
         "source": "room-plans/room-10.png",
         "bytes": 55244,
         "sha256": "cfbcec3579427016de555027fcb16077e5cb0b4bcfda604b05f85832d70fc2ec"
       },
-      "room-plans/room-10.d36df356589496e5.svg": {
+      "room-plans/room-10.7e120bbe1f1efef6.svg": {
         "source": "room-plans/room-10.svg",
         "bytes": 76968,
-        "sha256": "d36df356589496e51f1f6dcebdf615883d9f999b23366d9e0eeecad4301192ed"
+        "sha256": "7e120bbe1f1efef603e9befcfca56e339d61e0a5af8149ec77a74120a66002f0"
       },
       "room-plans/room-11.de2a81a75f3a9e01.png": {
         "source": "room-plans/room-11.png",
         "bytes": 30461,
         "sha256": "de2a81a75f3a9e01d3b8fb37ec4393b91cdc74619c49190c9fe3b2b65bc4959b"
       },
-      "room-plans/room-11.8ccd11dadaa121d4.svg": {
+      "room-plans/room-11.ade2c255b0fb0361.svg": {
         "source": "room-plans/room-11.svg",
         "bytes": 25180,
-        "sha256": "8ccd11dadaa121d4ba0d94483c25d87ad3efd32ea13dadd56b105a7ffc6ed86d"
+        "sha256": "ade2c255b0fb0361644464cea02756f431bb821758ddee7e97dcc31d9919c7d9"
       },
-      "room-plans/room-12.63ab7c7ce1c0a490.png": {
+      "room-plans/room-12.2cbf36f1a3b17750.png": {
         "source": "room-plans/room-12.png",
-        "bytes": 37478,
-        "sha256": "63ab7c7ce1c0a49029501934b3373154a9ee4711a5017418a72d3568ca6edc0b"
+        "bytes": 37578,
+        "sha256": "2cbf36f1a3b17750f33662dbdf980d992950caa9116d90d617bc1723930bd703"
       },
-      "room-plans/room-12.a9abce287eb39e53.svg": {
+      "room-plans/room-12.6a0b1c8a545bd815.svg": {
         "source": "room-plans/room-12.svg",
-        "bytes": 29776,
-        "sha256": "a9abce287eb39e536872cd61bb4f48d9a83da040c0aa0c0be84729cb2e3da9f8"
+        "bytes": 30572,
+        "sha256": "6a0b1c8a545bd8152b7463b962773fe2ed5aa9560fcc5523ce10e7314dcb5799"
       },
       "room-plans/room-13.cd92141366897d67.png": {
         "source": "room-plans/room-13.png",
         "bytes": 41939,
         "sha256": "cd92141366897d67d8fedab2d060e3731dee4f8f3e982f71cfb7b9ebd15e274c"
       },
-      "room-plans/room-13.a0997d1fe6effdf1.svg": {
+      "room-plans/room-13.2974b80cb0bdb9f4.svg": {
         "source": "room-plans/room-13.svg",
         "bytes": 57869,
-        "sha256": "a0997d1fe6effdf1f95c7fbe804835292f7875716fac23076561d444266bc559"
+        "sha256": "2974b80cb0bdb9f4293651403734afe8615c8c6a7f81de0628852f7eb768ff47"
       },
       "room-plans/room-14.1dba0e2bfa9afa13.png": {
         "source": "room-plans/room-14.png",
         "bytes": 27736,
         "sha256": "1dba0e2bfa9afa137a74f6c1763d7fe015fa3f2044a3736451d37b071e677c03"
       },
-      "room-plans/room-14.463f2ff4ca45af05.svg": {
+      "room-plans/room-14.0a466a92fd21c199.svg": {
         "source": "room-plans/room-14.svg",
         "bytes": 6470,
-        "sha256": "463f2ff4ca45af05849a040a9b59a7612066ad9fa2dfa6b0cd8a55e166d113cb"
+        "sha256": "0a466a92fd21c1991c15eb8789d695fe511855e1978de069977e56ce67c0a694"
       },
       "room-plans/room-15.0fa6593126fbc7ac.png": {
         "source": "room-plans/room-15.png",
         "bytes": 30146,
         "sha256": "0fa6593126fbc7acc42fe751831fda69011e7faf6ecf15321e8093a5c042c1e7"
       },
-      "room-plans/room-15.bb549ca73158fbc6.svg": {
+      "room-plans/room-15.b5f94c0bfc6351ee.svg": {
         "source": "room-plans/room-15.svg",
         "bytes": 10461,
-        "sha256": "bb549ca73158fbc68b01b2374ce6f5c2363a923fe2b062656a823f9d4e386cd4"
+        "sha256": "b5f94c0bfc6351eec621a516015a452db918ec039b190e31f769e492ad1cdaa6"
       },
-      "room-plans/room-16.f9eb615cf9df5e1f.png": {
+      "room-plans/room-16.700cd7ddbb75e9fb.png": {
         "source": "room-plans/room-16.png",
-        "bytes": 49659,
-        "sha256": "f9eb615cf9df5e1f3f3590e5a235aa69a4aca8ffc5e889271faeb3fb58911403"
-      },
-      "room-plans/room-16.1ddbaf2c25458015.svg": {
-        "source": "room-plans/room-16.svg",
-        "bytes": 34836,
-        "sha256": "1ddbaf2c25458015f3f6ceac0cf4db7e4371c08ae000cf800f60c6c2b082e96e"
-      },
-      "room-plans/room-17.700cd7ddbb75e9fb.png": {
-        "source": "room-plans/room-17.png",
         "bytes": 80294,
         "sha256": "700cd7ddbb75e9fb0be47d7c0419e427f183694cfd6224b76e4151742f5e0516"
       },
-      "room-plans/room-17.d2fb8ffd36e750ae.svg": {
-        "source": "room-plans/room-17.svg",
+      "room-plans/room-16.69ba1d33d4fc12d8.svg": {
+        "source": "room-plans/room-16.svg",
         "bytes": 88689,
-        "sha256": "d2fb8ffd36e750ae81a4affc4f0c4e375f2d401cdb6c1241ddfc9c73f6a4fd8c"
+        "sha256": "69ba1d33d4fc12d88bc21498b17a0fd694cf2c63dfc603f9a052b612747d5e59"
       },
-      "room-plans/room-18.05a8ee618cc9b941.png": {
+      "room-plans/room-17.d3d040d82a30c81a.png": {
+        "source": "room-plans/room-17.png",
+        "bytes": 41377,
+        "sha256": "d3d040d82a30c81ac539e4cfc064e46911d0a05b50481e0bc856d2764597ca34"
+      },
+      "room-plans/room-17.c1c5afeeabd5cbda.svg": {
+        "source": "room-plans/room-17.svg",
+        "bytes": 38905,
+        "sha256": "c1c5afeeabd5cbdad43980271b7ed6a353bfaba00a83626f9ac49b88cc7a5145"
+      },
+      "room-plans/room-18.ca4c71b792caa537.png": {
         "source": "room-plans/room-18.png",
-        "bytes": 41321,
-        "sha256": "05a8ee618cc9b9414cf445cdb7c3c6270044bf6edf1f020b6542f31b7a899951"
+        "bytes": 62008,
+        "sha256": "ca4c71b792caa537100f581f0ce8407262e9b5d698c8f33831ac5e224db88055"
       },
-      "room-plans/room-18.4e3ad24efe737110.svg": {
+      "room-plans/room-18.83c18aab6e904077.svg": {
         "source": "room-plans/room-18.svg",
-        "bytes": 38227,
-        "sha256": "4e3ad24efe737110acb7cd52f51bd38aeba1037b943c635efa900952b738a8f9"
+        "bytes": 63495,
+        "sha256": "83c18aab6e904077d17f4cded0117d56de5c25e30906a2de47d1f646e05a28c3"
       },
-      "room-plans/room-19.b2ece529368c88fa.png": {
+      "room-plans/room-19.5a3b5ebac894e821.png": {
         "source": "room-plans/room-19.png",
-        "bytes": 62040,
-        "sha256": "b2ece529368c88fa0bfba48af196c6ef89b235e193090ecd670aad570bbc6220"
-      },
-      "room-plans/room-19.ded5721de4ffe501.svg": {
-        "source": "room-plans/room-19.svg",
-        "bytes": 69525,
-        "sha256": "ded5721de4ffe50141cdfd87ea367088f234f22838951d147da347e0e42ed58d"
-      },
-      "room-plans/room-20.5a3b5ebac894e821.png": {
-        "source": "room-plans/room-20.png",
         "bytes": 32972,
         "sha256": "5a3b5ebac894e82160ee40e2e40c576e235ed38465464759b655a03f1a00e99c"
       },
-      "room-plans/room-20.b53cd09a7b756753.svg": {
-        "source": "room-plans/room-20.svg",
+      "room-plans/room-19.756dfc7a510b2055.svg": {
+        "source": "room-plans/room-19.svg",
         "bytes": 33688,
-        "sha256": "b53cd09a7b7567536e75eb37ea6d2f17bebc40bb39fd6e0031899eb73965d58a"
+        "sha256": "756dfc7a510b205549a2f21513ac9f60b599d364cb4bf6df38d4eba344790b44"
       },
-      "room-plans/room-21.820c1ccc6a6739b3.png": {
-        "source": "room-plans/room-21.png",
+      "room-plans/room-20.820c1ccc6a6739b3.png": {
+        "source": "room-plans/room-20.png",
         "bytes": 43686,
         "sha256": "820c1ccc6a6739b31779db2f03f1f66082e5e0380f0ee04b7a419e2d9ba2f7eb"
       },
-      "room-plans/room-21.030bcac824dabe04.svg": {
-        "source": "room-plans/room-21.svg",
+      "room-plans/room-20.c65a83398281df27.svg": {
+        "source": "room-plans/room-20.svg",
         "bytes": 137956,
-        "sha256": "030bcac824dabe047fd87b8c215330d8448221630b317c2bc3aef6c4f45aafed"
+        "sha256": "c65a83398281df27af367a513ff075a71730a08e63a2cddf60c137a45f821d8c"
       },
-      "room-plans/room-22.6a4d2eb9e74799d2.png": {
-        "source": "room-plans/room-22.png",
+      "room-plans/room-21.6a4d2eb9e74799d2.png": {
+        "source": "room-plans/room-21.png",
         "bytes": 26723,
         "sha256": "6a4d2eb9e74799d242bdfe7d7871f6cd08250b3ae357830b343a8ca24de1b937"
       },
-      "room-plans/room-22.102cde6dfeaa8b10.svg": {
-        "source": "room-plans/room-22.svg",
+      "room-plans/room-21.7734755508b799a4.svg": {
+        "source": "room-plans/room-21.svg",
         "bytes": 13961,
-        "sha256": "102cde6dfeaa8b101356e21fea99ae172b6bbf88458f5e041dc6d314e894daf8"
+        "sha256": "7734755508b799a4199b4b33f2d9be2ca4a4d448399778332c9bc1993ad9770d"
       },
-      "room-plans/room-23.6d53986d15ddf4ea.png": {
-        "source": "room-plans/room-23.png",
+      "room-plans/room-22.6d53986d15ddf4ea.png": {
+        "source": "room-plans/room-22.png",
         "bytes": 63952,
         "sha256": "6d53986d15ddf4ea20e3e76bceeca54edc83a045dc0f864a22631ac284862c0c"
       },
-      "room-plans/room-23.d2dfd6ad0229090c.svg": {
-        "source": "room-plans/room-23.svg",
+      "room-plans/room-22.231bace8c9594c0d.svg": {
+        "source": "room-plans/room-22.svg",
         "bytes": 120565,
-        "sha256": "d2dfd6ad0229090cd237e47ad2e1ebe15f385d129dc8bf84413e44e637a86b9b"
+        "sha256": "231bace8c9594c0d5b04437defc7a469669cce09cb914de110c4219e61347486"
       },
-      "room-plans/room-24.0ccb7830711ad7cb.png": {
-        "source": "room-plans/room-24.png",
+      "room-plans/room-23.0ccb7830711ad7cb.png": {
+        "source": "room-plans/room-23.png",
         "bytes": 35503,
         "sha256": "0ccb7830711ad7cb574ae525e09f02a3032c018cd2829fd4e7ce621c5b8815f1"
       },
-      "room-plans/room-24.71792329111d2568.svg": {
-        "source": "room-plans/room-24.svg",
+      "room-plans/room-23.012f663cc55de4c9.svg": {
+        "source": "room-plans/room-23.svg",
         "bytes": 33772,
-        "sha256": "71792329111d25682672be8a05e1890aa6f7feaa24dc514fe724bff1105157b0"
+        "sha256": "012f663cc55de4c99354392ad8d16fc5cbb1e6bce0f2d85f5685aaf89a6ea6e6"
       },
-      "room-plans/room-25.38cae4973e687644.png": {
-        "source": "room-plans/room-25.png",
+      "room-plans/room-24.38cae4973e687644.png": {
+        "source": "room-plans/room-24.png",
         "bytes": 43910,
         "sha256": "38cae4973e68764429d96a62942910cd3d292584d8b53949b0d06cc684bcb01a"
       },
-      "room-plans/room-25.ad7b54c1dd2fce06.svg": {
-        "source": "room-plans/room-25.svg",
+      "room-plans/room-24.f5dfebe2a9f80c1e.svg": {
+        "source": "room-plans/room-24.svg",
         "bytes": 46864,
-        "sha256": "ad7b54c1dd2fce069631b6546e8c868109bf385879b530898db5a70a072e9d3b"
+        "sha256": "f5dfebe2a9f80c1e5bd2a0047a21b39bfddc373f7c722ae7cf5c094406299ced"
       },
-      "room-plans/room-26.44c7d513fa356480.png": {
-        "source": "room-plans/room-26.png",
+      "room-plans/room-25.44c7d513fa356480.png": {
+        "source": "room-plans/room-25.png",
         "bytes": 42579,
         "sha256": "44c7d513fa3564800defb34e026a28d72b5ada6a7e8b52924dd8ca57f19e9040"
       },
-      "room-plans/room-26.de45f9ec42f2d017.svg": {
-        "source": "room-plans/room-26.svg",
+      "room-plans/room-25.a167e9c792e12b25.svg": {
+        "source": "room-plans/room-25.svg",
         "bytes": 19920,
-        "sha256": "de45f9ec42f2d017687ce45209f829bfa7463e46c0148dae7407c1528249a330"
+        "sha256": "a167e9c792e12b253c4543a45d83af108a18ba2af98a7404b49dc49485e73dec"
       },
-      "room-plans/room-27.d23af7b24308cc7f.png": {
-        "source": "room-plans/room-27.png",
+      "room-plans/room-26.d23af7b24308cc7f.png": {
+        "source": "room-plans/room-26.png",
         "bytes": 55050,
         "sha256": "d23af7b24308cc7f9657e83bfdffe609695caa96300080c449366d217ef350f5"
       },
-      "room-plans/room-27.ba9b2caac06a4837.svg": {
-        "source": "room-plans/room-27.svg",
+      "room-plans/room-26.86807670b6c771a2.svg": {
+        "source": "room-plans/room-26.svg",
         "bytes": 66034,
-        "sha256": "ba9b2caac06a4837303753edfebb694c589b0b8935b3af47eac94a607eb8714f"
+        "sha256": "86807670b6c771a2f97b4f6b321f2c98ece8447d3a1b5771079c7a8e158be5bc"
       },
-      "room-plans/room-28.3eaa0cf167278b9c.png": {
+      "room-plans/room-27.54c60b966764c5a9.png": {
+        "source": "room-plans/room-27.png",
+        "bytes": 78233,
+        "sha256": "54c60b966764c5a935cf3fa034828ea98a86d442fa67c667e21f99d3e8857b59"
+      },
+      "room-plans/room-27.e8cef01d09dfff7b.svg": {
+        "source": "room-plans/room-27.svg",
+        "bytes": 64823,
+        "sha256": "e8cef01d09dfff7b6a2fd5cc93810a1fd57cea462b9fb18a046fd719a963f68e"
+      },
+      "room-plans/room-28.0fd8279062b2a245.png": {
         "source": "room-plans/room-28.png",
-        "bytes": 58947,
-        "sha256": "3eaa0cf167278b9cb961dc5a9776fa04ee3501cf62e90e7d073332b3b90bed5f"
-      },
-      "room-plans/room-28.0a8da6529db005b0.svg": {
-        "source": "room-plans/room-28.svg",
-        "bytes": 106676,
-        "sha256": "0a8da6529db005b0b45ebf392e313ff55413ab6e5799d271ec35354baa048a1f"
-      },
-      "room-plans/room-29.241bedd428b17740.png": {
-        "source": "room-plans/room-29.png",
-        "bytes": 39531,
-        "sha256": "241bedd428b177403ff1c740fd5da11fba6898b78e9e2fb21aaf27ac99d91908"
-      },
-      "room-plans/room-29.23f9ad1aa335e483.svg": {
-        "source": "room-plans/room-29.svg",
-        "bytes": 51257,
-        "sha256": "23f9ad1aa335e4838b9e23aa503d874358bed5b741b0d1bcb3b80de7224f9e3f"
-      },
-      "room-plans/room-30.0fd8279062b2a245.png": {
-        "source": "room-plans/room-30.png",
         "bytes": 48286,
         "sha256": "0fd8279062b2a245e0a407ee532997f510ab6dd19d9577acdbf3c675690475fb"
       },
-      "room-plans/room-30.c88ab58ddd7a4d92.svg": {
-        "source": "room-plans/room-30.svg",
+      "room-plans/room-28.435df82bcf2cd4b3.svg": {
+        "source": "room-plans/room-28.svg",
         "bytes": 142127,
-        "sha256": "c88ab58ddd7a4d92dd15633815b35021d3342f2a716ba1ef1b9bc084d1cfec3f"
+        "sha256": "435df82bcf2cd4b39ed0300aa7187c305233f88b13f1f5fdd66c7c7958bdd8ad"
       },
-      "room-plans/room-31.3ca3523cd6ad710e.png": {
-        "source": "room-plans/room-31.png",
+      "room-plans/room-29.3ca3523cd6ad710e.png": {
+        "source": "room-plans/room-29.png",
         "bytes": 59760,
         "sha256": "3ca3523cd6ad710e1ee5eaede4f6a2383ec157c1f356e3999adbe115dfd2c96a"
       },
-      "room-plans/room-31.375bafb11bb3154d.svg": {
-        "source": "room-plans/room-31.svg",
+      "room-plans/room-29.ac7b792dd9501e42.svg": {
+        "source": "room-plans/room-29.svg",
         "bytes": 92844,
-        "sha256": "375bafb11bb3154d162afda48dc5523fe9f038faf9c91f08fc208943c097c1d0"
+        "sha256": "ac7b792dd9501e42bd7370a74edc4fd63c379afea006cf411e23180e0e7a462f"
       },
-      "room-plans/room-32.f58258325ada0710.png": {
-        "source": "room-plans/room-32.png",
+      "room-plans/room-30.f58258325ada0710.png": {
+        "source": "room-plans/room-30.png",
         "bytes": 40099,
         "sha256": "f58258325ada0710705bd6b85127783eb07a93908ef342d2bca40a3f22ad2b8f"
       },
-      "room-plans/room-32.024b9319450cb839.svg": {
-        "source": "room-plans/room-32.svg",
+      "room-plans/room-30.8685a4f762cbe510.svg": {
+        "source": "room-plans/room-30.svg",
         "bytes": 131890,
-        "sha256": "024b9319450cb839f24352aedf5c0c53cd69b0dcd99d6cda798ae6a026a71c85"
+        "sha256": "8685a4f762cbe5108c94d3115e77b0ed29242f24acf547daf41b4e3b9c424f3e"
       },
-      "room-plans/room-33.321350a16b97e024.png": {
-        "source": "room-plans/room-33.png",
+      "room-plans/room-31.321350a16b97e024.png": {
+        "source": "room-plans/room-31.png",
         "bytes": 40389,
         "sha256": "321350a16b97e02489b5ce2133531743746472a1c447da5905d5c0ca868f31fd"
       },
-      "room-plans/room-33.11406a1ed83aa1e3.svg": {
-        "source": "room-plans/room-33.svg",
+      "room-plans/room-31.2c223bddf708b19e.svg": {
+        "source": "room-plans/room-31.svg",
         "bytes": 88555,
-        "sha256": "11406a1ed83aa1e30c1f0dd9115546fdc9cc92347154d3a85ce7f07d234a348c"
+        "sha256": "2c223bddf708b19e7b68a66af767d4701ad36321a130fdcd5c0ab0fa7ea8de95"
       },
-      "room-plans/room-34.7a664872a1e6c23d.png": {
-        "source": "room-plans/room-34.png",
+      "room-plans/room-32.7a664872a1e6c23d.png": {
+        "source": "room-plans/room-32.png",
         "bytes": 45484,
         "sha256": "7a664872a1e6c23d03008802b6f65a27f2ccea86afb9366ad0dbff04bcc7a3ee"
       },
-      "room-plans/room-34.7aca953c306b9bc9.svg": {
-        "source": "room-plans/room-34.svg",
+      "room-plans/room-32.0d557a6cd66425aa.svg": {
+        "source": "room-plans/room-32.svg",
         "bytes": 124996,
-        "sha256": "7aca953c306b9bc9809a2b52ac7542577e95acc852945b1b42178cab0e0a7e7f"
+        "sha256": "0d557a6cd66425aa1d73912d6f2f0078fd842e30c7c6a2755a3c7463275e4149"
       },
-      "room-plans/room-35.8eee4123365c64eb.png": {
-        "source": "room-plans/room-35.png",
+      "room-plans/room-33.8eee4123365c64eb.png": {
+        "source": "room-plans/room-33.png",
         "bytes": 46676,
         "sha256": "8eee4123365c64eb2d77cab813ade642db1d774ab1e3b19787546e87b9f0e6f2"
       },
-      "room-plans/room-35.172c125348a84815.svg": {
-        "source": "room-plans/room-35.svg",
+      "room-plans/room-33.9b6da682817229a7.svg": {
+        "source": "room-plans/room-33.svg",
         "bytes": 74107,
-        "sha256": "172c125348a84815ec47ffd03466f1d625c8be9a948eddbe069b82781c3ae6f5"
+        "sha256": "9b6da682817229a73c6e886947c3e6b80fa3e2a06809039bfc2744544827819b"
+      },
+      "room-plans/room-34.ba078e33cb09c50b.png": {
+        "source": "room-plans/room-34.png",
+        "bytes": 39334,
+        "sha256": "ba078e33cb09c50b3f7a38d4107fc433b541c57e47922e4227dd23efd9539791"
+      },
+      "room-plans/room-34.2e00a3534a1cc61e.svg": {
+        "source": "room-plans/room-34.svg",
+        "bytes": 22536,
+        "sha256": "2e00a3534a1cc61efc5c4b4bbcf3de79b8e06bb14f7ba3b0c8751b5b12c6d9f2"
+      },
+      "room-plans/room-35.26f9d1bd11ec447f.png": {
+        "source": "room-plans/room-35.png",
+        "bytes": 30821,
+        "sha256": "26f9d1bd11ec447f398b666d09a5b2d49e05a55ff760b15134bed5f0e1360dd0"
+      },
+      "room-plans/room-35.50141ed7cd70337e.svg": {
+        "source": "room-plans/room-35.svg",
+        "bytes": 31521,
+        "sha256": "50141ed7cd70337ebb880ff00988b44f71255c3d81ca84ff71d8fca72460e199"
+      },
+      "ashley-heights-presentation-images.ff68caf019ad086a.zip": {
+        "source": "archive of full-resolution display JPEGs",
+        "bytes": 32682326,
+        "sha256": "ff68caf019ad086aa98d8d5fa45ff413aba133d71512c671acc48a0742cfbc80"
       }
     },
-    "external_downloads": {
-      "ashley-heights-drawings.f21f043de9f7d846.zip": {
-        "source": "ashley-heights-drawings.zip",
-        "bytes": 3080235,
-        "sha256": "f21f043de9f7d846e2c396c7318059b1c43eb6eee527f6c9e4ec4a86657d6f64",
-        "url": "https://github.com/robjampar/ashley-heights-tour/releases/download/brochure-2922f044e2e7/ashley-heights-drawings.f21f043de9f7d846.zip"
-      },
-      "ashley-heights-elevations-A3.2e7f33e2dbf57cdc.pdf": {
-        "source": "ashley-heights-elevations-A3.pdf",
-        "bytes": 284140,
-        "sha256": "2e7f33e2dbf57cdc28d2913cdecd50c4420e0d677f9f850aad661659016135d6",
-        "url": "https://github.com/robjampar/ashley-heights-tour/releases/download/brochure-2922f044e2e7/ashley-heights-elevations-A3.2e7f33e2dbf57cdc.pdf"
-      },
-      "ashley-heights-house-brochure.2922f044e2e74150.pdf": {
-        "source": "ashley-heights-house-brochure.pdf",
-        "bytes": 134263508,
-        "sha256": "2922f044e2e741500a1df9b16f1402fa2883148c482986c4278626a18852b844",
-        "url": "https://github.com/robjampar/ashley-heights-tour/releases/download/brochure-2922f044e2e7/ashley-heights-house-brochure.2922f044e2e74150.pdf"
-      },
-      "ashley-heights-presentation-images.01d26b2ffd3881ad.zip": {
-        "source": "archive of full-resolution display JPEGs",
-        "bytes": 23684629,
-        "sha256": "01d26b2ffd3881adc75f7c5b883a19367cbb56cbb71de3877db6907170d128f2",
-        "url": "https://github.com/robjampar/ashley-heights-tour/releases/download/brochure-2922f044e2e7/ashley-heights-presentation-images.01d26b2ffd3881ad.zip"
-      }
-    }
+    "external_downloads": {}
   },
   "principal_gable_wall": {
     "proposed": {
@@ -2173,7 +2158,7 @@
       "method": "Measured furniture studies; separate design review required"
     }
   },
-  "published_utc": "2026-11-12T00:06:53.505216+00:00",
+  "published_utc": "2026-12-15T01:06:37.702350+00:00",
   "model_updated_at": "2026-09-24T12:10:39.641579+00:00",
   "source_native_sha256": "a634e317ea480f2a52aafc5709ece8e89ca9945894d20f7fcc34142aa4e8c418",
   "source_geometry_sha256": "470a901e1845d2e8b70a043ad91dd6a1836fb95b144dbbb96bbf3b3407518415",
@@ -2186,13 +2171,13 @@
       "bytes": 531449,
       "sha256": "ee090474080cd08c5fdf3ac67cb9ac91df71335482e617968fc37083a22b07bf"
     },
-    "proposal-compact.dec570af7ac5539a.glb.gz": {
-      "bytes": 42857869,
-      "sha256": "dec570af7ac5539a0e12ab8d8dac47e338652dbbebe11b9a0cf06d56080665f6"
+    "proposal-compact.471700af28d19bd2.glb.gz": {
+      "bytes": 41834526,
+      "sha256": "471700af28d19bd28b81528b540f1fbffe82011573912526f896c71fa0ff0e7d"
     },
-    "proposal-compact-navigation.413860a840f606ed.json": {
-      "bytes": 3087781,
-      "sha256": "413860a840f606edcd319a8a0283609ea125abdacd32640c3ddb850210e82200"
+    "proposal-compact-navigation.495867d2474ecfd6.json": {
+      "bytes": 3067417,
+      "sha256": "495867d2474ecfd63b88d510bbee77fcf0feacc963ab235275adae6f10160b6c"
     },
     "proposal-planning.cd81d09767d91a84.glb.gz": {
       "bytes": 37004653,
@@ -2262,29 +2247,29 @@
       "bytes": 31782,
       "sha256": "f0ed5477dd49fa7529ec6ed7677d0a677a38591c6b57ce4df289be7484189774"
     },
-    "app.1dd88fbc95c2f076.js": {
-      "bytes": 5621144,
-      "sha256": "1dd88fbc95c2f07683dea0b3cf41810c75558a18ab26d8c8f13b91bd81e70e49"
+    "app.9286ef0cd3b9c24b.js": {
+      "bytes": 5623564,
+      "sha256": "9286ef0cd3b9c24b9d8a236a3845bad27ef7d5b4384dbc8a7b15390e26113cb1"
     }
   },
   "previous_assets": {
-    "proposal-compact.11afff1d45fb399f.glb.gz": {
-      "bytes": 42430049,
-      "sha256": "11afff1d45fb399fe2eb47fce7ca7ab71ebcd30194f2387b425d0386ba5d4637",
-      "retired_at_epoch": 1794442013.505216,
-      "retain_until_epoch": 1794443813.505216
+    "proposal-compact.dec570af7ac5539a.glb.gz": {
+      "bytes": 42857869,
+      "sha256": "dec570af7ac5539a0e12ab8d8dac47e338652dbbebe11b9a0cf06d56080665f6",
+      "retired_at_epoch": 1797296797.70235,
+      "retain_until_epoch": 1797298597.70235
     },
-    "proposal-compact-navigation.13155c244d0cde88.json": {
-      "bytes": 3087601,
-      "sha256": "13155c244d0cde8826796d4d3a5e1a04be8836bb1461053bb50f0b841375c293",
-      "retired_at_epoch": 1794442013.505216,
-      "retain_until_epoch": 1794443813.505216
+    "proposal-compact-navigation.413860a840f606ed.json": {
+      "bytes": 3087781,
+      "sha256": "413860a840f606edcd319a8a0283609ea125abdacd32640c3ddb850210e82200",
+      "retired_at_epoch": 1797296797.70235,
+      "retain_until_epoch": 1797298597.70235
     },
-    "app.473b66d9d374dced.js": {
+    "app.1dd88fbc95c2f076.js": {
       "bytes": 5621144,
-      "sha256": "473b66d9d374dcedd0d2d024b88e0457bf4f8e4d312584e9b2e1bdca7e53c447",
-      "retired_at_epoch": 1794442013.505216,
-      "retain_until_epoch": 1794443813.505216
+      "sha256": "1dd88fbc95c2f07683dea0b3cf41810c75558a18ab26d8c8f13b91bd81e70e49",
+      "retired_at_epoch": 1797296797.70235,
+      "retain_until_epoch": 1797298597.70235
     }
   },
   "easter": {
@@ -2317,9 +2302,9 @@
     "planning": "./?design=planning",
     "proposal_label": "Proposed",
     "proposal_revision": "P8",
-    "proposal_updated_at": "2026-11-11T15:44:38.536217+00:00",
-    "proposal_native_sha256": "b5f1344222502fac00a8b166bd5529e084e0844de2b99ec50ddafeb17b433d6c",
-    "proposal_geometry_sha256": "11d13b4a6b2054c8d905bbf1d1f37adcf6155055a2d04ed78a75398b995b4013",
+    "proposal_updated_at": "2026-12-15T00:59:55.409586+00:00",
+    "proposal_native_sha256": "40ba4a78f2dd51da85a1e9188133fb27b8278a4187cac17307f6ee1184dbecd6",
+    "proposal_geometry_sha256": "865bac4b6818729d856da797636142e0d64c0188a4f65d7da3bc90b5f67c5e98",
     "gate_aligned": "./?design=g1",
     "gate_aligned_updated_at": "2026-09-25T09:13:00.386616+00:00",
     "planning_label": "Proposed (planning application)",
@@ -2717,90 +2702,7 @@
     "basis": "Approximate road and low-detail neighbouring buildings from supplied site images"
   },
   "accuracy_note": "Photo and plan reconstruction; unmeasured details remain estimates.",
-  "staged_site_bytes": 893937863,
   "previous_runtime_assets": {
-    "visual-quality/74c8b3ab376ce5c2/compact-daylight.json": {
-      "bytes": 2422540,
-      "sha256": "e16ce525e16f6d86a2755fb3e7876d41e8c0584d613578d0d49681349f850d41"
-    },
-    "visual-quality/74c8b3ab376ce5c2/compact-furnishings.glb": {
-      "bytes": 24342292,
-      "sha256": "b4035b52e9768f396c0ed051e5602e7334917fa683bdfebc6c8093411b46d887"
-    },
-    "visual-quality/74c8b3ab376ce5c2/compact-furnishings.json": {
-      "bytes": 437716,
-      "sha256": "7653853ade7cc085c25f401d89ca2435449b12ec6f6d13645dfc922763bb458d"
-    },
-    "visual-quality/74c8b3ab376ce5c2/daylight-settings.json": {
-      "bytes": 237,
-      "sha256": "9ec312cb26f68a1f603f13e48b5c8546ae7a86492989657f1b084249adab07c8"
-    },
-    "visual-quality/74c8b3ab376ce5c2/planning-daylight.json": {
-      "bytes": 1645875,
-      "sha256": "25fd1a2938c4132a004b5ec3d1dc6fadfbacd3daee8dca079788c346c83ddb15"
-    },
-    "visual-quality/74c8b3ab376ce5c2/planning-furnishings.glb": {
-      "bytes": 21728584,
-      "sha256": "2f1956c01cd632685d76ae5308f969f24c6bf34b0a23e8792ae60eb69f80fa54"
-    },
-    "visual-quality/74c8b3ab376ce5c2/planning-furnishings.json": {
-      "bytes": 408983,
-      "sha256": "371fedcd03bbb38e209256402cdf408f0ad99061556fdfd1aece7a19ceb54cdb"
-    },
-    "structure/ab7ef09f0feb2839/index.html": {
-      "bytes": 9446,
-      "sha256": "38ad7b15699fde550c54a6a90694fd6a63a34bfdbc060da0b999d508e2d5a103"
-    },
-    "structure/ab7ef09f0feb2839/studio.css": {
-      "bytes": 14380,
-      "sha256": "4b5e9b82f5dbe759d3f272159404725a7253f7112677aa3e7d56bc446134c954"
-    },
-    "structure/ab7ef09f0feb2839/studio.js": {
-      "bytes": 813467,
-      "sha256": "e4d778374e56bae1d76fe3402a2eab4d50b06a85af94c5e11797b269cd94f3bd"
-    },
-    "structure/ab7ef09f0feb2839/model.json": {
-      "bytes": 1827934,
-      "sha256": "8ba2873b3a452aabf62722127b688739aea7d99a2b76e02d1f1be871aaf5e328"
-    },
-    "structure/ab7ef09f0feb2839/trials.json": {
-      "bytes": 144414,
-      "sha256": "ced148aeb453a7a4e92a853c271d1d4e5d9a0234c82e73df8b8a57cc68ae6aa4"
-    },
-    "structure/ab7ef09f0feb2839/members.json": {
-      "bytes": 38589975,
-      "sha256": "09a3110909aa4fe3bc9b2e3ea4a015d73ae768eac44003c3fd581a32bd16c807"
-    },
-    "structure/ab7ef09f0feb2839/member-schedule.json": {
-      "bytes": 18553135,
-      "sha256": "c4fe3387f8ecfc2b2dad2541d757a188ada7ed10fd51e200fde6658bc93511b3"
-    },
-    "structure/ab7ef09f0feb2839/pack.json": {
-      "bytes": 310,
-      "sha256": "79abb5d2f9b9b479ea225a36d8c4b971fa929c85af50ef6b93cd631ce628df37"
-    },
-    "structure/ab7ef09f0feb2839/trial-pack.json": {
-      "bytes": 382,
-      "sha256": "f0d5804a410b3f6c3e40263abda815a6437286b3d85c0cab9924c5a7cbd615e2"
-    },
-    "structure/ab7ef09f0feb2839/coordination-pack.pdf": {
-      "bytes": 332322,
-      "sha256": "785a1d91d9dbd88b6f1407c503d63a82f829ed74bf77f6bdd692860c6a2cdf56"
-    },
-    "structure/ab7ef09f0feb2839/trial-study.pdf": {
-      "bytes": 426225,
-      "sha256": "74a66fd2fb52d8af3f603c1e027a4e200447bcc2dff41367da9fa98f2c1b7f7f"
-    },
-    "structure/ab7ef09f0feb2839/garage-beam-block.json": {
-      "bytes": 177484,
-      "sha256": "14836adf680359f40a51d0d9359cbb9132892d1bc9b573a9bc9587de16c70717"
-    },
-    "structure/ab7ef09f0feb2839/garage-deck-enquiry.pdf": {
-      "bytes": 19262,
-      "sha256": "d1c0a801ada9f89d66b2fc3c612d3fd4e3aff085ee75aa1e098a08eb5dd55499"
-    }
-  },
-  "runtime_assets": {
     "visual-quality/2cb2511855ae5a2c/compact-daylight.json": {
       "bytes": 2422489,
       "sha256": "067617059b3b1fba1acf5bc63a5f1dbbc70cef76b34cb77e0e56c9e81d4cb220"
@@ -2826,6 +2728,88 @@
       "sha256": "2f1956c01cd632685d76ae5308f969f24c6bf34b0a23e8792ae60eb69f80fa54"
     },
     "visual-quality/2cb2511855ae5a2c/planning-furnishings.json": {
+      "bytes": 408983,
+      "sha256": "371fedcd03bbb38e209256402cdf408f0ad99061556fdfd1aece7a19ceb54cdb"
+    },
+    "structure/034827c4506fe23b/index.html": {
+      "bytes": 9446,
+      "sha256": "38ad7b15699fde550c54a6a90694fd6a63a34bfdbc060da0b999d508e2d5a103"
+    },
+    "structure/034827c4506fe23b/studio.css": {
+      "bytes": 14380,
+      "sha256": "4b5e9b82f5dbe759d3f272159404725a7253f7112677aa3e7d56bc446134c954"
+    },
+    "structure/034827c4506fe23b/studio.js": {
+      "bytes": 813467,
+      "sha256": "9c4b95db7c2eb68d40d5238bc9ec80bcfc3ab6e370dda51510c773f7f529bbaa"
+    },
+    "structure/034827c4506fe23b/model.json": {
+      "bytes": 1827934,
+      "sha256": "2c5cc5ee12f12063c9fc8b362a877cf53e7051b11fb62a73a245202310659886"
+    },
+    "structure/034827c4506fe23b/trials.json": {
+      "bytes": 144414,
+      "sha256": "18dc191e066660d5930a339d584dee0857acd883cadbaac0e0f491f8902eb8b4"
+    },
+    "structure/034827c4506fe23b/members.json": {
+      "bytes": 38589975,
+      "sha256": "8bd15f9fd1aa347a6ea6c38fcadc10c5444721337df14194388de0c48b032d77"
+    },
+    "structure/034827c4506fe23b/member-schedule.json": {
+      "bytes": 18553135,
+      "sha256": "6f6013487e4d7ac0872f623e9df84cc73f4a659594c2b114b4f31ce7768c6fdf"
+    },
+    "structure/034827c4506fe23b/pack.json": {
+      "bytes": 310,
+      "sha256": "79abb5d2f9b9b479ea225a36d8c4b971fa929c85af50ef6b93cd631ce628df37"
+    },
+    "structure/034827c4506fe23b/trial-pack.json": {
+      "bytes": 382,
+      "sha256": "f0d5804a410b3f6c3e40263abda815a6437286b3d85c0cab9924c5a7cbd615e2"
+    },
+    "structure/034827c4506fe23b/coordination-pack.pdf": {
+      "bytes": 332322,
+      "sha256": "785a1d91d9dbd88b6f1407c503d63a82f829ed74bf77f6bdd692860c6a2cdf56"
+    },
+    "structure/034827c4506fe23b/trial-study.pdf": {
+      "bytes": 426225,
+      "sha256": "74a66fd2fb52d8af3f603c1e027a4e200447bcc2dff41367da9fa98f2c1b7f7f"
+    },
+    "structure/034827c4506fe23b/garage-beam-block.json": {
+      "bytes": 177484,
+      "sha256": "14836adf680359f40a51d0d9359cbb9132892d1bc9b573a9bc9587de16c70717"
+    },
+    "structure/034827c4506fe23b/garage-deck-enquiry.pdf": {
+      "bytes": 19262,
+      "sha256": "a1ed3efc0a4edb33a1676ed0aea13488c1c4460002e3d780050c341acc4c8933"
+    }
+  },
+  "runtime_assets": {
+    "visual-quality/8cba7525a9c33019/compact-daylight.json": {
+      "bytes": 2411760,
+      "sha256": "0aec44990a27cb73dcbd910470f741bd5649fc588cc42ef5360264be29e76203"
+    },
+    "visual-quality/8cba7525a9c33019/compact-furnishings.glb": {
+      "bytes": 23980456,
+      "sha256": "35eccce8a41d0d2f66e8243939bfd2a1a2443488f766882eea1aad46759c4c09"
+    },
+    "visual-quality/8cba7525a9c33019/compact-furnishings.json": {
+      "bytes": 430397,
+      "sha256": "ae099509cd626adc35e7bcddf716822571abcc5fd911b4bc4a6004e1abfb2e95"
+    },
+    "visual-quality/8cba7525a9c33019/daylight-settings.json": {
+      "bytes": 237,
+      "sha256": "9ec312cb26f68a1f603f13e48b5c8546ae7a86492989657f1b084249adab07c8"
+    },
+    "visual-quality/8cba7525a9c33019/planning-daylight.json": {
+      "bytes": 1645875,
+      "sha256": "25fd1a2938c4132a004b5ec3d1dc6fadfbacd3daee8dca079788c346c83ddb15"
+    },
+    "visual-quality/8cba7525a9c33019/planning-furnishings.glb": {
+      "bytes": 21728584,
+      "sha256": "2f1956c01cd632685d76ae5308f969f24c6bf34b0a23e8792ae60eb69f80fa54"
+    },
+    "visual-quality/8cba7525a9c33019/planning-furnishings.json": {
       "bytes": 408983,
       "sha256": "371fedcd03bbb38e209256402cdf408f0ad99061556fdfd1aece7a19ceb54cdb"
     },
@@ -2917,65 +2901,89 @@
       "bytes": 271,
       "sha256": "8622a991caa44dec76de08dc5fe469493867d62faac93885b59143567a7e6194"
     },
-    "structure/034827c4506fe23b/index.html": {
-      "bytes": 9446,
-      "sha256": "38ad7b15699fde550c54a6a90694fd6a63a34bfdbc060da0b999d508e2d5a103"
+    "structure/98bca8bf7b0edf62/index.html": {
+      "bytes": 9593,
+      "sha256": "dc6813a47943106918358a4413b90f730e9896f0892359af9a8cb44f3b5c8aa5"
     },
-    "structure/034827c4506fe23b/studio.css": {
+    "structure/98bca8bf7b0edf62/studio.css": {
       "bytes": 14380,
       "sha256": "4b5e9b82f5dbe759d3f272159404725a7253f7112677aa3e7d56bc446134c954"
     },
-    "structure/034827c4506fe23b/studio.js": {
-      "bytes": 813467,
-      "sha256": "9c4b95db7c2eb68d40d5238bc9ec80bcfc3ab6e370dda51510c773f7f529bbaa"
+    "structure/98bca8bf7b0edf62/studio.js": {
+      "bytes": 815900,
+      "sha256": "1ea65a56971fd1fb1b86e49c321067105ebf2716b7809ab8d06a01f08ccd9fe1"
     },
-    "structure/034827c4506fe23b/model.json": {
-      "bytes": 1827934,
-      "sha256": "2c5cc5ee12f12063c9fc8b362a877cf53e7051b11fb62a73a245202310659886"
+    "structure/98bca8bf7b0edf62/model.json": {
+      "bytes": 1611780,
+      "sha256": "8ce728257fccc8bdb921971000a399b33e64fa8f52859f057ae246f4b9963914"
     },
-    "structure/034827c4506fe23b/trials.json": {
-      "bytes": 144414,
-      "sha256": "18dc191e066660d5930a339d584dee0857acd883cadbaac0e0f491f8902eb8b4"
+    "structure/98bca8bf7b0edf62/trials.json": {
+      "bytes": 143717,
+      "sha256": "17114788323a3ffb840bad703bc4c6d88cf7680e7b622d399e889711680502a8"
     },
-    "structure/034827c4506fe23b/members.json": {
-      "bytes": 38589975,
-      "sha256": "8bd15f9fd1aa347a6ea6c38fcadc10c5444721337df14194388de0c48b032d77"
+    "structure/98bca8bf7b0edf62/members.json": {
+      "bytes": 38551193,
+      "sha256": "d3ed6cf527c4ea96a4fb917dd4235ecfa6086770f5cc45680e5b2706e3d58ecd"
     },
-    "structure/034827c4506fe23b/member-schedule.json": {
-      "bytes": 18553135,
-      "sha256": "6f6013487e4d7ac0872f623e9df84cc73f4a659594c2b114b4f31ce7768c6fdf"
+    "structure/98bca8bf7b0edf62/member-schedule.json": {
+      "bytes": 18770491,
+      "sha256": "d82c4146770b72baba9841d0d7945793a607f3af6a9a42132ba972d5b1b20d94"
     },
-    "structure/034827c4506fe23b/pack.json": {
+    "structure/98bca8bf7b0edf62/pack.json": {
       "bytes": 310,
       "sha256": "79abb5d2f9b9b479ea225a36d8c4b971fa929c85af50ef6b93cd631ce628df37"
     },
-    "structure/034827c4506fe23b/trial-pack.json": {
+    "structure/98bca8bf7b0edf62/trial-pack.json": {
       "bytes": 382,
       "sha256": "f0d5804a410b3f6c3e40263abda815a6437286b3d85c0cab9924c5a7cbd615e2"
     },
-    "structure/034827c4506fe23b/coordination-pack.pdf": {
+    "structure/98bca8bf7b0edf62/coordination-pack.pdf": {
       "bytes": 332322,
       "sha256": "785a1d91d9dbd88b6f1407c503d63a82f829ed74bf77f6bdd692860c6a2cdf56"
     },
-    "structure/034827c4506fe23b/trial-study.pdf": {
+    "structure/98bca8bf7b0edf62/trial-study.pdf": {
       "bytes": 426225,
       "sha256": "74a66fd2fb52d8af3f603c1e027a4e200447bcc2dff41367da9fa98f2c1b7f7f"
     },
-    "structure/034827c4506fe23b/garage-beam-block.json": {
+    "structure/98bca8bf7b0edf62/garage-beam-block.json": {
       "bytes": 177484,
       "sha256": "14836adf680359f40a51d0d9359cbb9132892d1bc9b573a9bc9587de16c70717"
     },
-    "structure/034827c4506fe23b/garage-deck-enquiry.pdf": {
+    "structure/98bca8bf7b0edf62/garage-deck-enquiry.pdf": {
       "bytes": 19262,
-      "sha256": "a1ed3efc0a4edb33a1676ed0aea13488c1c4460002e3d780050c341acc4c8933"
+      "sha256": "e748b3fe98134dcbbf5569de66a99eabe5a765ef7c65aa204212267287a5fba9"
+    },
+    "structure/98bca8bf7b0edf62/loft-support.html": {
+      "bytes": 9367,
+      "sha256": "5a9a3f9af182143abdef118311e89f3fbbe134e11e4375294e572a2aa46c79dd"
+    },
+    "structure/98bca8bf7b0edf62/loft-support.js": {
+      "bytes": 4310,
+      "sha256": "3617b69cbfa7367a1a2ed09d72b69e3bb00e395ee944d93898f3f67dc4fb9bd6"
+    },
+    "structure/98bca8bf7b0edf62/loft-support.json": {
+      "bytes": 97251,
+      "sha256": "f6a8929cdac854c516f4eec845833073556fdc7530f388ee36576b50ed2a1ef0"
+    },
+    "structure/98bca8bf7b0edf62/covering-fit.json": {
+      "bytes": 365823,
+      "sha256": "0589f35011193082db489b8e2219dc261837207f9f76bdbb42fd2f22c11f8ea4"
+    },
+    "structure/98bca8bf7b0edf62/junction-review.json": {
+      "bytes": 787721,
+      "sha256": "0897ad211546f385b845839c2ecd510bced8e5eb100351c68ca64d0a261bf979"
+    },
+    "structure/98bca8bf7b0edf62/schedule.json": {
+      "bytes": 566210,
+      "sha256": "badc22da7f2e4f4e7bba888773980c0804f157a0f641518194ca0cb04c4432e6"
     }
   },
   "runtime_directories": {
-    "visual-quality": "visual-quality/2cb2511855ae5a2c/",
+    "visual-quality": "visual-quality/8cba7525a9c33019/",
     "people": "people/96a4dcd00dc42600/",
     "zombies": "zombies/f5a11103023ff335/",
     "vehicles": "vehicles/ab98225852418419/",
-    "structure": "structure/034827c4506fe23b/"
+    "structure": "structure/98bca8bf7b0edf62/"
   },
   "source_assets": {
     "house.glb": {
@@ -2987,12 +2995,12 @@
       "sourceSHA256": "ee090474080cd08c5fdf3ac67cb9ac91df71335482e617968fc37083a22b07bf"
     },
     "proposal-compact.glb": {
-      "path": "proposal-compact.dec570af7ac5539a.glb.gz",
-      "sourceSHA256": "b63f2a9479206d873b06cef2dee3ab80394d9d242b5516a516e868d362a88e8c"
+      "path": "proposal-compact.471700af28d19bd2.glb.gz",
+      "sourceSHA256": "f3793a438a7c67c494ec3b6818b8eca414136622dc6cf362a00077ede2d598aa"
     },
     "proposal-compact-navigation.json": {
-      "path": "proposal-compact-navigation.413860a840f606ed.json",
-      "sourceSHA256": "413860a840f606edcd319a8a0283609ea125abdacd32640c3ddb850210e82200"
+      "path": "proposal-compact-navigation.495867d2474ecfd6.json",
+      "sourceSHA256": "495867d2474ecfd63b88d510bbee77fcf0feacc963ab235275adae6f10160b6c"
     },
     "proposal-planning.glb": {
       "path": "proposal-planning.cd81d09767d91a84.glb.gz",
@@ -3063,26 +3071,31 @@
       "sourceSHA256": "f0ed5477dd49fa7529ec6ed7677d0a677a38591c6b57ce4df289be7484189774"
     }
   },
-  "release_method": "Verified main walkthrough update; existing photo tour, brochure and room studies preserved.",
+  "release_method": "Full Proposed walkthrough, B1, KW01, prep kitchen and owner brochure. Current production viewer assets retained for cached pages.",
   "current_revisions": {
     "compact": {
-      "continuousWingRoof": "continuous-wing-roof-2026-10-26",
-      "gardenWorkshopEnvelope": "garden-workshop-envelope-2026-10-26"
+      "continuousWingRoof": "courtyard-b-2026-12-14",
+      "gardenWorkshopEnvelope": "garden-workshop-envelope-2026-10-26",
+      "landingCeilingFlush": "landing-ceiling-flush-2026-11-12",
+      "vaultCornerSoffits": "vault-corner-soffits-2026-11-12",
+      "courtyardRoof": "B1",
+      "kneeWallReview": "KW01",
+      "prepFridge": "prep-corner-2026-12-15",
+      "prepEastGlass": "east-glazing-release-2026-12-15"
     },
     "planning": {
       "continuousWingRoof": "continuous-wing-roof-2026-10-26"
     }
   },
   "validation": {
-    "revision": "WM01-west-brick-finish-2026-10-29",
-    "sha256": "d5d6a88240d962d143632cbc16d25f8788124e6ea2f4f5588fd0e4419a0d39d8",
-    "scope": "Material/export checks and prior WM01 model validation; publication browser checks recorded separately."
+    "scope": "Walkthrough tests and model-derived brochure checks, no construction approval.",
+    "revision": "east-glazing-release-2026-12-15"
   },
   "structure": {
     "path": "./structure/",
-    "runtimePath": "./structure/034827c4506fe23b/",
+    "runtimePath": "./structure/98bca8bf7b0edf62/",
     "revision": "WM01-2026-10-29",
-    "members": 2583,
+    "members": 2406,
     "approvedForConstruction": false,
     "garageDeck": {
       "defaultOption": "beam-block",
@@ -3094,7 +3107,7 @@
         "approvedForConstruction": false
       },
       "members": 335,
-      "enquiryPack": "./structure/034827c4506fe23b/garage-deck-enquiry.pdf",
+      "enquiryPack": "./structure/98bca8bf7b0edf62/garage-deck-enquiry.pdf",
       "approvedForConstruction": false
     }
   },
@@ -3109,5 +3122,6 @@
       "models": 4,
       "bytes": 7420848
     }
-  }
+  },
+  "estimated_site_bytes": 985289177
 }
